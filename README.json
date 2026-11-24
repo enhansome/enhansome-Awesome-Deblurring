@@ -1103,7 +1103,7 @@
             "open_issues": 135,
             "owner": "megvii-research",
             "repo": "NAFNet",
-            "stars": 3229,
+            "stars": 3230,
             "topics": [
               "deblur",
               "denoise",
@@ -1569,7 +1569,7 @@
             "open_issues": 2,
             "owner": "plusgood-steven",
             "repo": "ID-Blau",
-            "stars": 62,
+            "stars": 61,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1888,7 +1888,7 @@
             "open_issues": 70,
             "owner": "DmitryUlyanov",
             "repo": "deep-image-prior",
-            "stars": 8093,
+            "stars": 8094,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -3307,11 +3307,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T18:01:17Z",
+            "last_commit": "2026-11-24T04:17:47Z",
             "open_issues": 2014,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39268,
+            "stars": 39280,
             "topics": [
               "ai",
               "machine-learning",
@@ -4684,7 +4684,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T21:51:57.991Z",
+    "last_updated": "2026-11-24T20:28:00.736Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Image and Video Deblurring",
