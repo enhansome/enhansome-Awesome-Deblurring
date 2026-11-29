@@ -1103,7 +1103,7 @@
             "open_issues": 135,
             "owner": "megvii-research",
             "repo": "NAFNet",
-            "stars": 3235,
+            "stars": 3237,
             "topics": [
               "deblur",
               "denoise",
@@ -3308,10 +3308,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2024,
+            "open_issues": 2025,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39575,
+            "stars": 39590,
             "topics": [
               "ai",
               "machine-learning",
@@ -4684,7 +4684,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:54:25.075Z",
+    "last_updated": "2026-11-29T18:26:55.711Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Image and Video Deblurring",
