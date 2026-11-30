@@ -935,7 +935,7 @@
             "open_issues": 56,
             "owner": "swz30",
             "repo": "Restormer",
-            "stars": 2687,
+            "stars": 2688,
             "topics": [
               "cvpr2022",
               "defocus-deblurring",
@@ -1103,7 +1103,7 @@
             "open_issues": 135,
             "owner": "megvii-research",
             "repo": "NAFNet",
-            "stars": 3237,
+            "stars": 3240,
             "topics": [
               "deblur",
               "denoise",
@@ -1134,7 +1134,7 @@
             "open_issues": 2,
             "owner": "zhaoyuzhi",
             "repo": "D2HNet",
-            "stars": 81,
+            "stars": 82,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1341,7 +1341,7 @@
             "open_issues": 29,
             "owner": "kkkls",
             "repo": "FFTformer",
-            "stars": 402,
+            "stars": 403,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1545,7 +1545,7 @@
             "open_issues": 3,
             "owner": "KAIST-VICLab",
             "repo": "FMA-Net",
-            "stars": 705,
+            "stars": 704,
             "topics": [
               "deblurring",
               "super-resolution"
@@ -1888,7 +1888,7 @@
             "open_issues": 70,
             "owner": "DmitryUlyanov",
             "repo": "deep-image-prior",
-            "stars": 8094,
+            "stars": 8095,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -3087,7 +3087,7 @@
             "open_issues": 12,
             "owner": "Chen-Rao",
             "repo": "VD-Diff",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -3307,11 +3307,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2025,
+            "last_commit": "2026-11-30T12:17:24Z",
+            "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39590,
+            "stars": 39607,
             "topics": [
               "ai",
               "machine-learning",
@@ -4684,7 +4684,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:26:55.711Z",
+    "last_updated": "2026-11-30T23:03:32.887Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Image and Video Deblurring",
