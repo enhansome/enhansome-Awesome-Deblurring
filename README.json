@@ -496,7 +496,7 @@
             "open_issues": 15,
             "owner": "csdwren",
             "repo": "SelfDeblur",
-            "stars": 374,
+            "stars": 375,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -935,7 +935,7 @@
             "open_issues": 56,
             "owner": "swz30",
             "repo": "Restormer",
-            "stars": 2688,
+            "stars": 2689,
             "topics": [
               "cvpr2022",
               "defocus-deblurring",
@@ -1006,7 +1006,7 @@
             "open_issues": 49,
             "owner": "ZhendongWang6",
             "repo": "Uformer",
-            "stars": 949,
+            "stars": 948,
             "topics": [
               "deep-learning",
               "image-deblurring",
@@ -1103,7 +1103,7 @@
             "open_issues": 135,
             "owner": "megvii-research",
             "repo": "NAFNet",
-            "stars": 3240,
+            "stars": 3239,
             "topics": [
               "deblur",
               "denoise",
@@ -1155,7 +1155,7 @@
             "open_issues": 26,
             "owner": "megvii-research",
             "repo": "TLC",
-            "stars": 258,
+            "stars": 257,
             "topics": [
               "deep-learning",
               "neural-network"
@@ -1434,7 +1434,7 @@
             "open_issues": 8,
             "owner": "VinAIResearch",
             "repo": "Blur2Blur",
-            "stars": 75,
+            "stars": 76,
             "topics": [
               "blind-image-deblurring",
               "blur2blur",
@@ -1569,7 +1569,7 @@
             "open_issues": 2,
             "owner": "plusgood-steven",
             "repo": "ID-Blau",
-            "stars": 61,
+            "stars": 62,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1888,7 +1888,7 @@
             "open_issues": 70,
             "owner": "DmitryUlyanov",
             "repo": "deep-image-prior",
-            "stars": 8095,
+            "stars": 8094,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -2636,7 +2636,7 @@
             "open_issues": 26,
             "owner": "megvii-research",
             "repo": "TLC",
-            "stars": 258,
+            "stars": 257,
             "topics": [
               "deep-learning",
               "neural-network"
@@ -3307,11 +3307,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T12:17:24Z",
+            "last_commit": "2026-11-30T23:25:38Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39607,
+            "stars": 39628,
             "topics": [
               "ai",
               "machine-learning",
@@ -4684,7 +4684,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:03:32.887Z",
+    "last_updated": "2026-12-02T07:29:20.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Image and Video Deblurring",
@@ -4696,7 +4696,7 @@
       "open_issues": 1,
       "owner": "subeeshvasu",
       "repo": "Awesome-Deblurring",
-      "stars": 2922,
+      "stars": 2923,
       "topics": [
         "burst-deblurring",
         "camera-shake",
