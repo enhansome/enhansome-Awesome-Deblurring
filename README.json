@@ -270,7 +270,7 @@
             "open_issues": 31,
             "owner": "jiangsutx",
             "repo": "SRN-Deblur",
-            "stars": 763,
+            "stars": 761,
             "topics": [
               "computer-vision",
               "deblurring",
@@ -295,7 +295,7 @@
             "open_issues": 148,
             "owner": "KupynOrest",
             "repo": "DeblurGAN",
-            "stars": 2640,
+            "stars": 2637,
             "topics": [
               "blurry-images",
               "computer-vision",
@@ -436,7 +436,7 @@
             "open_issues": 70,
             "owner": "VITA-Group",
             "repo": "DeblurGANv2",
-            "stars": 1196,
+            "stars": 1198,
             "topics": [
               "deblurgan",
               "deep-learning",
@@ -466,7 +466,7 @@
             "open_issues": 70,
             "owner": "VITA-Group",
             "repo": "DeblurGANv2",
-            "stars": 1196,
+            "stars": 1198,
             "topics": [
               "deblurgan",
               "deep-learning",
@@ -496,7 +496,7 @@
             "open_issues": 15,
             "owner": "csdwren",
             "repo": "SelfDeblur",
-            "stars": 375,
+            "stars": 374,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -580,7 +580,7 @@
             "open_issues": 10,
             "owner": "minyuanye",
             "repo": "SIUN",
-            "stars": 212,
+            "stars": 217,
             "topics": [
               "deblurring",
               "deep-learning",
@@ -676,7 +676,7 @@
             "open_issues": 37,
             "owner": "swz30",
             "repo": "MPRNet",
-            "stars": 1399,
+            "stars": 1403,
             "topics": [
               "computer-vision",
               "cvpr-2021",
@@ -769,7 +769,7 @@
             "open_issues": 22,
             "owner": "huawei-noah",
             "repo": "Pretrained-IPT",
-            "stars": 471,
+            "stars": 470,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -790,7 +790,7 @@
             "open_issues": 37,
             "owner": "swz30",
             "repo": "MPRNet",
-            "stars": 1399,
+            "stars": 1403,
             "topics": [
               "computer-vision",
               "cvpr-2021",
@@ -821,10 +821,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2022-04-12T05:29:37Z",
-            "open_issues": 32,
+            "open_issues": 31,
             "owner": "megvii-model",
             "repo": "HINet",
-            "stars": 402,
+            "stars": 401,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -845,7 +845,7 @@
             "open_issues": 21,
             "owner": "chosj95",
             "repo": "MIMO-UNet",
-            "stars": 453,
+            "stars": 454,
             "topics": [
               "deep-learning",
               "pytorch"
@@ -907,7 +907,7 @@
             "id": 427269445,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-15T15:59:35Z",
+            "last_commit": "2026-12-09T04:05:55Z",
             "open_issues": 45,
             "owner": "INVOKERer",
             "repo": "DeepRFT",
@@ -932,10 +932,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-10-23T13:41:29Z",
-            "open_issues": 56,
+            "open_issues": 55,
             "owner": "swz30",
             "repo": "Restormer",
-            "stars": 2689,
+            "stars": 2706,
             "topics": [
               "cvpr2022",
               "defocus-deblurring",
@@ -1006,7 +1006,7 @@
             "open_issues": 49,
             "owner": "ZhendongWang6",
             "repo": "Uformer",
-            "stars": 948,
+            "stars": 946,
             "topics": [
               "deep-learning",
               "image-deblurring",
@@ -1032,10 +1032,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2024-08-21T07:44:17Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "XLearning-SCU",
             "repo": "2022-CVPR-AirNet",
-            "stars": 240,
+            "stars": 242,
             "topics": [
               "dehazing",
               "denoising",
@@ -1103,7 +1103,7 @@
             "open_issues": 135,
             "owner": "megvii-research",
             "repo": "NAFNet",
-            "stars": 3239,
+            "stars": 3264,
             "topics": [
               "deblur",
               "denoise",
@@ -1155,7 +1155,7 @@
             "open_issues": 26,
             "owner": "megvii-research",
             "repo": "TLC",
-            "stars": 257,
+            "stars": 258,
             "topics": [
               "deep-learning",
               "neural-network"
@@ -1230,7 +1230,7 @@
             "open_issues": 20,
             "owner": "AHupuJR",
             "repo": "EFNet",
-            "stars": 207,
+            "stars": 208,
             "topics": [
               "deblurring",
               "eccv2022",
@@ -1278,7 +1278,7 @@
             "open_issues": 21,
             "owner": "LeiaLi",
             "repo": "ReLoBlur",
-            "stars": 91,
+            "stars": 92,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1320,7 +1320,7 @@
             "open_issues": 6,
             "owner": "Fangzhenxuan",
             "repo": "UFPDeblur",
-            "stars": 57,
+            "stars": 58,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1341,7 +1341,7 @@
             "open_issues": 29,
             "owner": "kkkls",
             "repo": "FFTformer",
-            "stars": 403,
+            "stars": 405,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1379,7 +1379,7 @@
             "id": 643897227,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2025-01-15T08:04:04Z",
+            "last_commit": "2026-12-28T07:53:39Z",
             "open_issues": 20,
             "owner": "zhengchen1999",
             "repo": "HI-Diff",
@@ -1404,7 +1404,7 @@
             "open_issues": 11,
             "owner": "lingyanruan",
             "repo": "LaKDNet",
-            "stars": 128,
+            "stars": 127,
             "topics": [
               "cnn",
               "defocus-deblurring",
@@ -1503,7 +1503,7 @@
             "open_issues": 9,
             "owner": "aipixel",
             "repo": "FourierDiff",
-            "stars": 87,
+            "stars": 86,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1590,7 +1590,7 @@
             "open_issues": 3,
             "owner": "nachifur",
             "repo": "RDDM",
-            "stars": 586,
+            "stars": 585,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1632,7 +1632,7 @@
             "open_issues": 4,
             "owner": "ZhijingS",
             "repo": "DA_event_deblur",
-            "stars": 22,
+            "stars": 23,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1653,7 +1653,7 @@
             "open_issues": 5,
             "owner": "bnm6900030",
             "repo": "swintormer",
-            "stars": 46,
+            "stars": 47,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1674,7 +1674,7 @@
             "open_issues": 6,
             "owner": "hmyang0727",
             "repo": "GyroDeblurNet",
-            "stars": 54,
+            "stars": 56,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -1770,7 +1770,7 @@
             "open_issues": 11,
             "owner": "cszn",
             "repo": "IRCNN",
-            "stars": 612,
+            "stars": 611,
             "topics": [
               "color-demosaicking",
               "deep-model",
@@ -1951,7 +1951,7 @@
             "open_issues": 13,
             "owner": "cszn",
             "repo": "DPSR",
-            "stars": 848,
+            "stars": 847,
             "topics": [
               "blurry-images",
               "plug-and-play",
@@ -2312,7 +2312,7 @@
             "open_issues": 13,
             "owner": "INVOKERer",
             "repo": "LoFormer",
-            "stars": 62,
+            "stars": 63,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -2452,7 +2452,7 @@
             "open_issues": 5,
             "owner": "sczhou",
             "repo": "STFAN",
-            "stars": 184,
+            "stars": 185,
             "topics": [
               "alignment",
               "fac-layer",
@@ -2561,7 +2561,7 @@
             "open_issues": 1,
             "owner": "zzh-tech",
             "repo": "ESTRNN",
-            "stars": 335,
+            "stars": 336,
             "topics": [
               "dataset",
               "deblurring",
@@ -2590,7 +2590,7 @@
             "open_issues": 2,
             "owner": "codeslake",
             "repo": "PVDNet",
-            "stars": 124,
+            "stars": 125,
             "topics": [
               "deep-learning",
               "pytorch",
@@ -2636,7 +2636,7 @@
             "open_issues": 26,
             "owner": "megvii-research",
             "repo": "TLC",
-            "stars": 257,
+            "stars": 258,
             "topics": [
               "deep-learning",
               "neural-network"
@@ -2813,7 +2813,7 @@
             "open_issues": 1,
             "owner": "zzh-tech",
             "repo": "ESTRNN",
-            "stars": 335,
+            "stars": 336,
             "topics": [
               "dataset",
               "deblurring",
@@ -2997,7 +2997,7 @@
             "open_issues": 3,
             "owner": "xuboming8",
             "repo": "DSTNet",
-            "stars": 86,
+            "stars": 87,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -3041,7 +3041,7 @@
             "open_issues": 2,
             "owner": "huicongzhang",
             "repo": "BSSTNet",
-            "stars": 77,
+            "stars": 78,
             "topics": [
               "cvpr2024",
               "pytorch-implementation",
@@ -3108,7 +3108,7 @@
             "open_issues": 2,
             "owner": "Ascend-Research",
             "repo": "Turtle",
-            "stars": 130,
+            "stars": 131,
             "topics": [
               "deblurring",
               "denoising",
@@ -3307,11 +3307,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
-            "open_issues": 2026,
+            "last_commit": "2026-12-31T22:00:05Z",
+            "open_issues": 2058,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39628,
+            "stars": 39985,
             "topics": [
               "ai",
               "machine-learning",
@@ -3427,7 +3427,7 @@
             "open_issues": 1,
             "owner": "shangwei5",
             "repo": "D2Net",
-            "stars": 40,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -3621,7 +3621,7 @@
             "open_issues": 7,
             "owner": "AHupuJR",
             "repo": "REFID",
-            "stars": 60,
+            "stars": 62,
             "topics": [
               "cvpr2023",
               "deblurring",
@@ -3765,7 +3765,7 @@
             "open_issues": 0,
             "owner": "jixiang2016",
             "repo": "dualBR",
-            "stars": 7,
+            "stars": 6,
             "topics": [
               "blur",
               "rs",
@@ -3951,7 +3951,7 @@
             "open_issues": 3,
             "owner": "Abdullah-Abuolaim",
             "repo": "defocus-deblurring-dual-pixel",
-            "stars": 223,
+            "stars": 224,
             "topics": [
               "autofocus",
               "computational-photography",
@@ -4225,7 +4225,7 @@
             "open_issues": 3,
             "owner": "lingyanruan",
             "repo": "DRBNet",
-            "stars": 129,
+            "stars": 128,
             "topics": [
               "deep-learning",
               "defocus-blur",
@@ -4358,7 +4358,7 @@
             "open_issues": 11,
             "owner": "lingyanruan",
             "repo": "LaKDNet",
-            "stars": 128,
+            "stars": 127,
             "topics": [
               "cnn",
               "defocus-deblurring",
@@ -4388,7 +4388,7 @@
             "open_issues": 4,
             "owner": "PieceZhang",
             "repo": "MPT-CataBlur",
-            "stars": 23,
+            "stars": 24,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -4506,7 +4506,7 @@
             "open_issues": 1,
             "owner": "zzh-tech",
             "repo": "ESTRNN",
-            "stars": 335,
+            "stars": 336,
             "topics": [
               "dataset",
               "deblurring",
@@ -4605,7 +4605,7 @@
             "open_issues": 1,
             "owner": "zzh-tech",
             "repo": "ESTRNN",
-            "stars": 335,
+            "stars": 336,
             "topics": [
               "dataset",
               "deblurring",
@@ -4674,7 +4674,7 @@
             "open_issues": 21,
             "owner": "LeiaLi",
             "repo": "ReLoBlur",
-            "stars": 91,
+            "stars": 92,
             "topics": []
           },
           "first_seen": "2026-08-28T21:03:39.758Z"
@@ -4684,7 +4684,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T07:29:20.693Z",
+    "last_updated": "2027-01-01T18:07:23.968Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Image and Video Deblurring",
@@ -4696,7 +4696,7 @@
       "open_issues": 1,
       "owner": "subeeshvasu",
       "repo": "Awesome-Deblurring",
-      "stars": 2923,
+      "stars": 2922,
       "topics": [
         "burst-deblurring",
         "camera-shake",
